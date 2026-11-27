@@ -25,3 +25,9 @@ docker run -d --name jms_lion -p 8081:8081 \
 -v $(pwd)/config.yml:/opt/lion/config.yml \
 jumpserver/lion
 ```
+
+## 许可证
+
+Copyright (c) 2014-2026 FIT2CLOUD, All rights reserved.
+
+本项目基于 GNU General Public License version 3（GPLv3）许可，与 [JumpServer 主仓库](https://github.com/jumpserver/jumpserver)一致。完整许可文本请参阅 [LICENSE](LICENSE)。
